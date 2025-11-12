@@ -1,0 +1,43 @@
+{
+  "user": {
+    "id": 101,
+    "name": "Sujith M",
+    "email": "sujith.m@example.com",
+    "roles": ["admin", "consultant"],
+    "profile": {
+      "dob": "1990-05-15",
+      "gender": "male",
+      "address": {
+        "street": "Plot No 45, Tech Park",
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "zip": "500081"
+      },
+      "preferences": {
+        "notifications": true,
+        "theme": "dark",
+        "language": "en"
+      }
+    }
+  },
+  "projects": [
+    {
+      "projectId": "P1001",
+      "name": "AI Integration",
+      "status": "active",
+      "team": [
+        {"name": "Kiran Joshi", "role": "Manager"},
+        {"name": "Suhas Muchandi", "role": "Skip Manager"}
+      ]
+    },
+    {
+      "projectId": "P1002",
+      "name": "Cloud Migration",
+      "status": "completed",
+      "team": [
+        {"name": "Anita Rao", "role": "Lead"},
+        {"name": "Ravi Kumar", "role": "DevOps"}
+      ]
+    }
+  ]
+}

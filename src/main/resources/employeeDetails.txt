@@ -1,0 +1,2 @@
+name: Akash, age:27, salary:35000
+name: Prakash, age: 50, salary:34489
